@@ -1091,3 +1091,14 @@ input, textarea {
     font-size: .9rem;
   }
 }
+
+/* Honor the hidden state even when a control also uses .btn. */
+#analytics-preferences[hidden],
+#analytics-settings[hidden],
+#analytics-storage-error[hidden] {
+  display: none;
+}
+
+#analytics-preferences {
+  padding-block: 1rem;
+}

@@ -89,6 +89,18 @@
     </div>
   </header>
 
+  {% if GOOGLE_ANALYTICS %}
+  <section class="container section-alt" id="analytics-preferences" aria-labelledby="analytics-heading" hidden>
+    <h2 id="analytics-heading">Optional website analytics</h2>
+    <p>Allow Google Analytics to help us understand how people find and use this site? You can change your choice in the footer at any time. <a href="{{ SITEURL }}/privacy.html">About website analytics</a></p>
+    <p id="analytics-storage-error" role="status" hidden>Your browser could not save this preference. Analytics remains off.</p>
+    <div class="cta-row">
+      <button class="btn btn-ghost" type="button" id="analytics-decline">Reject analytics</button>
+      <button class="btn btn-ghost" type="button" id="analytics-accept">Allow analytics</button>
+    </div>
+  </section>
+  {% endif %}
+
   <main id="top" class="{% block main_class %}stack{% endblock %}">
     {% block content %}{% endblock %}
   </main>
@@ -97,9 +109,18 @@
     <div class="container">
       <small>© <span id="year"></span> {{ SITENAME }}. All rights reserved. <a href="mailto:sales@mcindi.com?subject=Project%20Inquiry">Request a Consultation</a></small>
     </div>
+    <div class="container">
+      <a href="{{ SITEURL }}/privacy.html">Privacy</a>
+      {% if GOOGLE_ANALYTICS %}
+      <button class="btn btn-ghost" type="button" id="analytics-settings" aria-controls="analytics-preferences" hidden>Analytics preferences</button>
+      {% endif %}
+    </div>
   </footer>
 
   <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/script.js"></script>
+  {% if GOOGLE_ANALYTICS %}
+  <script defer src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/analytics.js" data-measurement-id="{{ GOOGLE_ANALYTICS | e }}"></script>
+  {% endif %}
   {% block scripts %}{% endblock %}
 </body>
 </html>
