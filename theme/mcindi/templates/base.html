@@ -90,15 +90,16 @@
   </header>
 
   {% if GOOGLE_ANALYTICS %}
-  <section class="container section-alt" id="analytics-preferences" aria-labelledby="analytics-heading" hidden>
+  <dialog class="analytics-dialog" id="analytics-preferences" aria-labelledby="analytics-heading" aria-describedby="analytics-description"{% if page and page.slug == "privacy" %} data-skip-initial-prompt{% endif %}>
     <h2 id="analytics-heading">Optional website analytics</h2>
-    <p>Allow Google Analytics to help us understand how people find and use this site? You can change your choice in the footer at any time. <a href="{{ SITEURL }}/privacy.html">About website analytics</a></p>
+    <p id="analytics-description">Allow Google Analytics to help us understand how people find and use this site? You can change your choice in the footer at any time.</p>
+    <p><a href="{{ SITEURL }}/privacy.html" target="_blank" rel="noopener">About website analytics (opens in a new tab)</a></p>
     <p id="analytics-storage-error" role="status" hidden>Your browser could not save this preference. Analytics remains off.</p>
-    <div class="cta-row">
-      <button class="btn btn-ghost" type="button" id="analytics-decline">Reject analytics</button>
-      <button class="btn btn-ghost" type="button" id="analytics-accept">Allow analytics</button>
+    <div class="analytics-dialog-actions">
+      <button type="button" id="analytics-decline" autofocus>Reject analytics</button>
+      <button type="button" id="analytics-accept">Allow analytics</button>
     </div>
-  </section>
+  </dialog>
   {% endif %}
 
   <main id="top" class="{% block main_class %}stack{% endblock %}">
@@ -112,7 +113,7 @@
     <div class="container">
       <a href="{{ SITEURL }}/privacy.html">Privacy</a>
       {% if GOOGLE_ANALYTICS %}
-      <button class="btn btn-ghost" type="button" id="analytics-settings" aria-controls="analytics-preferences" hidden>Analytics preferences</button>
+      <button class="btn btn-ghost" type="button" id="analytics-settings" aria-controls="analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button>
       {% endif %}
     </div>
   </footer>

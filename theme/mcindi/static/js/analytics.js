@@ -4,11 +4,13 @@
 
   const setting = 'mcindi.analytics.v1';
   const disabled = 'ga-disable-' + id;
-  const banner = document.getElementById('analytics-preferences');
+  const dialog = document.getElementById('analytics-preferences');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
   const options = document.getElementById('analytics-settings');
   const decline = document.getElementById('analytics-decline');
   const accept = document.getElementById('analytics-accept');
   let loaded = false;
+  let initialPrompt = false;
   window[disabled] = true;
 
   function loadAnalytics() {
@@ -40,8 +42,7 @@
   }
 
   function applyChoice(choice) {
-    banner.hidden = true;
-    options.setAttribute('aria-expanded', 'false');
+    if (dialog.open) dialog.close();
     if (choice === 'allow') loadAnalytics();
     else stopAnalytics();
   }
@@ -58,15 +59,22 @@
       }
     }
     applyChoice(choice);
-    options.focus();
+  }
+
+  function openPreferences(isInitialPrompt) {
+    if (dialog.open) return;
+    initialPrompt = isInitialPrompt;
+    document.getElementById('analytics-storage-error').hidden = true;
+    dialog.showModal();
   }
 
   options.hidden = false;
-  options.addEventListener('click', () => {
-    banner.hidden = false;
-    options.setAttribute('aria-expanded', 'true');
-    banner.scrollIntoView({ block: 'nearest' });
-    decline.focus();
+  options.addEventListener('click', () => openPreferences(false));
+  dialog.addEventListener('cancel', (event) => {
+    // Escape never grants consent. When revisiting preferences, keep the saved choice.
+    if (!initialPrompt) return;
+    event.preventDefault();
+    saveChoice('deny');
   });
   decline.addEventListener('click', () => saveChoice('deny'));
   accept.addEventListener('click', () => saveChoice('allow'));
@@ -79,8 +87,5 @@
   let saved;
   try { saved = localStorage.getItem(setting); } catch {}
   if (saved === 'allow' || saved === 'deny') applyChoice(saved);
-  else {
-    banner.hidden = false;
-    options.setAttribute('aria-expanded', 'true');
-  }
+  else if (!dialog.hasAttribute('data-skip-initial-prompt')) openPreferences(true);
 })();
