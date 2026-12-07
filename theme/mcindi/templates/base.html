@@ -22,6 +22,9 @@
 
   <link rel="icon" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/img/logo.png" />
   <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/styles.css" />
+  {% if GOOGLE_ANALYTICS %}
+  <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/analytics.css" />
+  {% endif %}
 
   <script type="application/ld+json">
   {
@@ -92,7 +95,7 @@
   {% if GOOGLE_ANALYTICS %}
   <dialog class="analytics-dialog" id="analytics-preferences" aria-labelledby="analytics-heading" aria-describedby="analytics-description"{% if page and page.slug == "privacy" %} data-skip-initial-prompt{% endif %}>
     <h2 id="analytics-heading">Optional website analytics</h2>
-    <p id="analytics-description">Allow Google Analytics to help us understand how people find and use this site? You can change your choice in the footer at any time.</p>
+    <p id="analytics-description">Allow Google Analytics to help us understand how people find and use the McIndi site and its public documentation? You can change your choice in the footer at any time.</p>
     <p><a href="{{ SITEURL }}/privacy.html" target="_blank" rel="noopener">About website analytics (opens in a new tab)</a></p>
     <p id="analytics-storage-error" role="status" hidden>Your browser could not save this preference. Analytics remains off.</p>
     <div class="analytics-dialog-actions">
