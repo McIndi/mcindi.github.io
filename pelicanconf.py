@@ -27,6 +27,7 @@ MENUITEMS = (
     ('Engagements', '/#offers'),
     ('Proof', '/#case-studies'),
     ('Team', '/#about'),
+    ('The McIndi Newsletter', '/newsletter/'),
 )
 
 # Ensure custom domain and Pages metadata get copied into output
