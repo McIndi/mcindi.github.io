@@ -55,4 +55,18 @@
       });
     });
   }
+  // Contact Google Forms only after a visitor chooses to open the embed.
+  const signupButton = document.getElementById('newsletter-load-form');
+  const signupContainer = document.getElementById('newsletter-form');
+  const signupTemplate = document.getElementById('newsletter-form-template');
+  if (signupButton && signupContainer && signupTemplate instanceof HTMLTemplateElement) {
+    signupButton.classList.add('btn');
+    signupButton.hidden = false;
+    signupButton.addEventListener('click', () => {
+      signupContainer.append(signupTemplate.content.cloneNode(true));
+      signupButton.disabled = true;
+      signupButton.textContent = 'Signup form opened';
+      signupContainer.querySelector('iframe').focus();
+    }, { once: true });
+  }
 })();

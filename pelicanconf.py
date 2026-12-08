@@ -26,6 +26,7 @@ MENUITEMS = (
     ('Engagements', '/#offers'),
     ('Proof', '/#case-studies'),
     ('Team', '/#about'),
+    ('The Event Queue', '/event-queue/'),
 )
 
 # Ensure custom domain and Pages metadata get copied into output
