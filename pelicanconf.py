@@ -15,9 +15,10 @@ TIMEZONE = 'America/New_York'
 DEFAULT_LANG = 'en'
 
 THEME = "theme/mcindi"
-DIRECT_TEMPLATES = ["index", "blog", "archives", "categories", "authors", "tags", "sitemap"]
+# Keep the retired blog's sources in Git, but do not publish articles.
+ARTICLE_PATHS = []
+DIRECT_TEMPLATES = ["index", "sitemap"]
 SITEMAP_SAVE_AS = "sitemap.xml"
-BLOG_SAVE_AS = "blog/index.html"
 DISPLAY_PAGES_ON_MENU = True
 DISPLAY_CATEGORIES_ON_MENU = False
 
