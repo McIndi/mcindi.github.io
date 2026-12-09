@@ -121,9 +121,9 @@ url: software/siematic/
         <a class="btn btn-ghost" href="/software/pki-workbench/">Learn More &rarr;</a>
       </article>
       <article class="card">
-        <span class="badge">GPLv3 &bull; Open Source</span>
+        <span class="badge">Fleet Automation &bull; Source Available</span>
         <h3>MAST</h3>
-        <p>Ingesting DataPower or API gateway security events? MAST manages the appliances producing them, including backups, config promotion, and governed operations across your estate.</p>
+        <p>SIEMatic tracks security events from DataPower and API gateways. Use MAST to manage the DataPower appliances behind those events, from backups to configuration promotion, alongside your Linux fleets.</p>
         <a class="btn btn-ghost" href="/software/mast/">Learn More &rarr;</a>
       </article>
       <article class="card">
