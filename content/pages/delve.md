@@ -114,9 +114,9 @@ url: software/delve/
         <a class="btn btn-ghost" href="/software/siematic/">Learn More &rarr;</a>
       </article>
       <article class="card">
-        <span class="badge">GPLv3 &bull; Open Source</span>
+        <span class="badge">Fleet Automation &bull; Source Available</span>
         <h3>MAST</h3>
-        <p>Delve already ingests DataPower and API gateway security events. MAST is the estate manager producing them, including backups, config promotion, and governance at scale.</p>
+        <p>Delve ingests DataPower and API gateway security events. MAST automates fleets of DataPower appliances and Linux hosts. On DataPower, it handles work such as backups and configuration promotion.</p>
         <a class="btn btn-ghost" href="/software/mast/">Learn More &rarr;</a>
       </article>
       <article class="card">

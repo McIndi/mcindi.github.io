@@ -114,9 +114,9 @@ url: software/ansible-dev-sandbox/
         <a class="btn btn-ghost" href="/software/project-armory/">Learn More &rarr;</a>
       </article>
       <article class="card">
-        <span class="badge">GPLv3 &bull; Open Source</span>
+        <span class="badge">Fleet Automation &bull; Source Available</span>
         <h3>MAST</h3>
-        <p>MAST integrates natively with Ansible and CI/CD. This is the harness for testing the roles that drive it before they touch a real appliance estate.</p>
+        <p>MAST automates IBM DataPower and Linux fleets. If you drive DataPower operations with Ansible, test those roles in an isolated CI-ready harness before they touch an appliance estate.</p>
         <a class="btn btn-ghost" href="/software/mast/">Learn More &rarr;</a>
       </article>
       <article class="card">
