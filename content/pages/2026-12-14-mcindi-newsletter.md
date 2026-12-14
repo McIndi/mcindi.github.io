@@ -8,7 +8,7 @@ Slug: 2026-12-14-mcindi-newsletter
 Status: hidden
 save_as: newsletter/2026-12-14/index.html
 url: newsletter/2026-12-14/
-Template: briefing
+Template: issue
 
 <section class="hero br-hero">
   <div class="container">

@@ -1,0 +1,8 @@
+{# A web-hosted newsletter issue: the briefing layout plus the email signup block.
+   Use it with "Template: issue" in the issue's Markdown file. #}
+{% extends "briefing.html" %}
+
+{% block content %}
+{{ super() }}
+{% include "newsletter_signup.html" %}
+{% endblock %}
