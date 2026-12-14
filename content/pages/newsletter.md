@@ -4,7 +4,11 @@ Summary: A weekly briefing on infrastructure security and AI tooling.
 Save_as: newsletter/index.html
 URL: newsletter/
 
-A weekly briefing on infrastructure security and AI tooling. Find out what changed, who’s affected, and what to do next.
+A weekly briefing on infrastructure security and AI tooling. Find out what changed, who's affected, and what to do next.
+
+## Issues
+
+- [Dec 14, 2026: When the control plane goes dark](/newsletter/2026-12-14/) (week of Dec 8–14)
 
 ## Subscribe by email
 
