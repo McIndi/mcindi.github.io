@@ -8,6 +8,7 @@ A weekly briefing on infrastructure security and AI tooling. Find out what chang
 
 ## Issues
 
+- [Dec 21, 2026: Identity, kernels, and post-quantum plumbing](/newsletter/2026-12-21/) (week of Dec 14–21)
 - [Dec 14, 2026: When the control plane goes dark](/newsletter/2026-12-14/) (week of Dec 8–14)
 
 ## Subscribe by email
