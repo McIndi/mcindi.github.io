@@ -93,7 +93,7 @@ url: software/mast/
     <div class="grid">
       <article class="card">
         <h3>SIEMatic &amp; Delve</h3>
-        <p>MAST can send its audit trail to syslog and webhooks. <a href="/software/siematic/">SIEMatic</a> and <a href="/software/delve/">Delve</a> are separate McIndi products with their own pages.</p>
+        <p>MAST can send its audit trail to syslog and webhooks. <a href="/software/siematic/">SIEMatic</a> is for security audit and detection. <a href="/software/delve/">Delve</a> is for searching and reshaping any data.</p>
       </article>
       <article class="card">
         <span class="badge">GPLv3 &bull; Dev Preview</span>
