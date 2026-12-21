@@ -21,14 +21,6 @@ url: software/mast/
       </div>
       <div class="hero-stats">
         <div class="stat-box">
-          <span class="stat-num">300+</span>
-          <span class="stat-label">Appliances under management</span>
-        </div>
-        <div class="stat-box">
-          <span class="stat-num">20+</span>
-          <span class="stat-label">Years of DataPower expertise</span>
-        </div>
-        <div class="stat-box">
           <span class="stat-num">BSL 1.1</span>
           <span class="stat-label">MAST 4 license</span>
         </div>
@@ -101,7 +93,7 @@ url: software/mast/
     <div class="grid">
       <article class="card">
         <h3>SIEMatic &amp; Delve</h3>
-        <p>Send DataPower events somewhere useful. <a href="/software/siematic/">SIEMatic</a> and <a href="/software/delve/">Delve</a> both ingest, search, and alert on the security events and config-drift records your appliances produce.</p>
+        <p>MAST can send its audit trail to syslog and webhooks. <a href="/software/siematic/">SIEMatic</a> and <a href="/software/delve/">Delve</a> are separate McIndi products with their own pages.</p>
       </article>
       <article class="card">
         <span class="badge">GPLv3 &bull; Dev Preview</span>
@@ -112,7 +104,7 @@ url: software/mast/
       <article class="card">
         <span class="badge">Ansible &bull; DevOps</span>
         <h3>Ansible Dev Sandbox</h3>
-        <p>MAST already integrates with Ansible and CI/CD. Test the roles that drive it in a container-isolated, CI-ready harness before they touch a real appliance estate.</p>
+        <p>MAST runs in CI/CD pipelines through <code>mast remote run</code>. If you write Ansible roles for DataPower, test them in a container-isolated, CI-ready harness before they touch a real appliance estate.</p>
         <a class="btn btn-ghost" href="/software/ansible-dev-sandbox/">Learn More &rarr;</a>
       </article>
     </div>
