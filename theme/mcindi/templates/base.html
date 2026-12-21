@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{% block title %}{{ SITENAME }}{% if SITESUBTITLE %} — {{ SITESUBTITLE }}{% endif %}{% endblock %}</title>
-  <meta name="description" content="{% block description %}{{ SITEDESCRIPTION or 'Senior technology leadership for regulated, mission-critical environments.' }}{% endblock %}" />
-  <link rel="canonical" href="{% block canonical %}{{ SITEURL }}/{% endblock %}" />
+  <title>{% filter e %}{% block title %}{{ SITENAME }}{% if SITESUBTITLE %} — {{ SITESUBTITLE }}{% endif %}{% endblock %}{% endfilter %}</title>
+  <meta name="description" content="{% filter e %}{% block description %}{{ SITEDESCRIPTION or 'Senior technology leadership for regulated, mission-critical environments.' }}{% endblock %}{% endfilter %}" />
+  <link rel="canonical" href="{% filter e %}{% block canonical %}{{ SITEURL }}/{% endblock %}{% endfilter %}" />
 
   <meta property="og:site_name" content="{{ SITENAME }}" />
   <meta property="og:locale" content="{{ (DEFAULT_LANG or 'en') ~ '_US' }}" />
-  <meta property="og:title" content="{% block og_title %}{{ self.title() }}{% endblock %}" />
-  <meta property="og:description" content="{% block og_description %}{{ self.description() }}{% endblock %}" />
+  <meta property="og:title" content="{% filter e %}{% block og_title %}{{ self.title() }}{% endblock %}{% endfilter %}" />
+  <meta property="og:description" content="{% filter e %}{% block og_description %}{{ self.description() }}{% endblock %}{% endfilter %}" />
   <meta property="og:type" content="{% block og_type %}website{% endblock %}" />
-  <meta property="og:url" content="{{ self.canonical() }}" />
+  <meta property="og:url" content="{{ self.canonical()|e }}" />
   <meta property="og:image" content="{% block og_image %}{{ SITEURL }}/{{ THEME_STATIC_DIR }}/img/logo.png{% endblock %}" />
 
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="{{ self.og_title() }}" />
-  <meta name="twitter:description" content="{{ self.og_description() }}" />
+  <meta name="twitter:title" content="{{ self.og_title()|e }}" />
+  <meta name="twitter:description" content="{{ self.og_description()|e }}" />
   <meta name="twitter:image" content="{{ self.og_image() }}" />
 
   <link rel="icon" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/img/logo.png" />
