@@ -2,7 +2,7 @@ Title: Certificate and TLS Readiness Assessment
 Slug: certificate-readiness-assessment
 Template: service
 Status: hidden
-Summary: A fixed-price, 5-day assessment. We list every certificate on the addresses you give us, rank what expires first, and deliver a PDF report, a CSV, a CBOM and a 30-minute readout.
+Summary: A 5-day assessment for a fixed price of $7,500. We list every certificate on the addresses you give us, rank what expires first, and deliver a PDF report, a CSV, a CBOM and a 30-minute readout.
 save_as: services/certificate-readiness-assessment/index.html
 url: services/certificate-readiness-assessment/
 
@@ -10,9 +10,9 @@ url: services/certificate-readiness-assessment/
   <div class="container">
     <div class="hero-inner">
       <div class="hero-content">
-        <div class="eyebrow">5 days &bull; Fixed price &bull; Read-only</div>
+        <div class="eyebrow">5 days &bull; $7,500 fixed price &bull; Read-only</div>
         <h1>Do you know which certificates expire first?</h1>
-        <p>In 5 days we list every certificate on the addresses you give us, read the certificates stored on your DataPower and Linux systems if you have them, and tell you what to renew first. One fixed price, quoted up front.</p>
+        <p>In 5 days we list every certificate on the addresses you give us, read the certificates stored on your DataPower and Linux systems if you have them, and tell you what to renew first. The price is fixed: $7,500.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="mailto:sales@mcindi.com?subject=Certificate%20readiness%20assessment">Ask about the assessment</a>
           <a class="btn btn-ghost" href="/#offers">&larr; All engagements</a>
@@ -24,8 +24,8 @@ url: services/certificate-readiness-assessment/
           <span class="stat-label">From kickoff to readout</span>
         </div>
         <div class="stat-box">
-          <span class="stat-num">Fixed</span>
-          <span class="stat-label">Price quoted up front</span>
+          <span class="stat-num">$7,500</span>
+          <span class="stat-label">Fixed price for the 5 days</span>
         </div>
         <div class="stat-box">
           <span class="stat-num">Day 5</span>
@@ -155,7 +155,7 @@ url: services/certificate-readiness-assessment/
       <h2>Terms</h2>
     </div>
     <div class="card">
-      <p>Fixed price, quoted up front. 50% at signing, due in 15 days. 50% on completion. Done means every port is scanned or named unreachable, every stored certificate is listed, the files are delivered, the readout is held and the deletion is confirmed.</p>
+      <p>$7,500, fixed price, for the 5 days. 50% at signing, due in 15 days. 50% on completion. Done means every port is scanned or named unreachable, every stored certificate is listed, the files are delivered, the readout is held and the deletion is confirmed.</p>
     </div>
   </div>
 </section>
@@ -164,7 +164,7 @@ url: services/certificate-readiness-assessment/
   <div class="container">
     <div class="card">
       <h3>Want to know what you would find?</h3>
-      <p>Email us with a rough count of the addresses and systems you run. We will reply with the fixed price and a start date.</p>
+      <p>Email us with a rough count of the addresses and systems you run. We will reply with a start date.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="mailto:sales@mcindi.com?subject=Certificate%20readiness%20assessment">Email sales@mcindi.com</a>
         <a class="btn btn-ghost" href="/#offers">&larr; All engagements</a>
