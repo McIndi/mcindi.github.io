@@ -66,7 +66,7 @@ url: services/certificate-readiness-assessment/
   <div class="container">
     <div class="section-head">
       <h2>What we do in 5 days</h2>
-      <p>The work is read-only. We change nothing on your systems.</p>
+      <p>The work is read-only. We change nothing on your systems. We use <a href="https://github.com/McIndi/mast3" target="_blank" rel="noopener noreferrer">MAST</a>, McIndi's fleet automation and certificate inventory tool, to scan the TLS endpoints and read stored certificates.</p>
     </div>
     <div class="grid">
       <article class="card">
