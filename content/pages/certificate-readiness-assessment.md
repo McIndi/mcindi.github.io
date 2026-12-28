@@ -2,7 +2,7 @@ Title: Certificate and TLS Readiness Assessment
 Slug: certificate-readiness-assessment
 Template: service
 Status: hidden
-Summary: A 5-day assessment for a fixed price of $7,500. We list every certificate on the addresses you give us, rank what expires first, and deliver a PDF report, a CSV, a CBOM and a 30-minute readout.
+Summary: A 5-day assessment, $7,500 fixed price. We list your certificates and TLS settings and deliver a PDF report, a spreadsheet, a CSV, a CBOM and a 30-minute readout.
 save_as: services/certificate-readiness-assessment/index.html
 url: services/certificate-readiness-assessment/
 
@@ -85,6 +85,16 @@ url: services/certificate-readiness-assessment/
         <p>We rank the findings and set the renewal order, so your team knows where to start.</p>
       </article>
     </div>
+    <div class="card card-spaced">
+      <h3>For each host and port we record</h3>
+      <ul>
+        <li>Which TLS versions it accepts, from 1.0 to 1.3.</li>
+        <li>Every cipher suite it accepts, and the one it agrees on.</li>
+        <li>The key exchange group it agrees on, and whether it offers a hybrid post-quantum group such as X25519MLKEM768.</li>
+        <li>The certificate chain: signature algorithm, key type and key size.</li>
+        <li>A PQC readiness label for each endpoint: classical only, hybrid key exchange offered, or post-quantum certificate. The labels use the dates in NIST IR 8547 (initial public draft, November 2024): 112-bit keys such as RSA-2048 deprecated after 2030, RSA and elliptic-curve disallowed after 2035.</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -99,6 +109,7 @@ url: services/certificate-readiness-assessment/
         <ul>
           <li>A PDF report with ranked findings and the order to renew.</li>
           <li>A CSV of every certificate we found.</li>
+          <li>A spreadsheet in XLSX and CSV with one row per host and port and all the results above.</li>
           <li>A CycloneDX CBOM (cryptographic bill of materials).</li>
           <li>A 30-minute readout of the results with your team.</li>
         </ul>
