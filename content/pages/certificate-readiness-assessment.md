@@ -56,7 +56,7 @@ url: services/certificate-readiness-assessment/
       <article class="card">
         <span class="badge">Quantum readiness</span>
         <h3>The first question is the inventory</h3>
-        <p>NIST IR 8547 sets dates for moving off RSA and elliptic-curve keys and key exchange. You cannot plan that move for certificates you have not listed.</p>
+        <p>NIST IR 8547 (final, October 2026) deprecates quantum-vulnerable cryptography after 2030 and disallows it after 2035. That covers RSA, ECDSA and EdDSA signatures, and RSA and elliptic-curve key establishment, at every key size. You cannot plan that move for certificates you have not listed.</p>
       </article>
     </div>
   </div>
@@ -92,8 +92,9 @@ url: services/certificate-readiness-assessment/
         <li>Every cipher suite it accepts, and the one it agrees on.</li>
         <li>The key exchange group it agrees on, and whether it accepts a hybrid post-quantum key exchange group, such as X25519MLKEM768, when the client offers one.</li>
         <li>The certificate chain: signature algorithm, key type and key size.</li>
-        <li>Two PQC fields for each endpoint. Key exchange: classical only, hybrid, or ML-KEM only. Certificate: classical, or post-quantum (key and signature use ML-DSA or SLH-DSA). For each endpoint, the report gives the NIST IR 8547 date that applies to its key exchange and to its certificate key and signature.</li>
+        <li>Two PQC fields for each endpoint. Key exchange: classical only, hybrid, or ML-KEM only. Certificate: classical, or post-quantum (key and signature use ML-DSA or SLH-DSA).</li>
       </ul>
+      <p>NIST IR 8547 (final, October 2026) deprecates quantum-vulnerable cryptography after 2030 and disallows it after 2035. That covers RSA, ECDSA and EdDSA signatures, and RSA and elliptic-curve key establishment, at every key size. For each endpoint, the report says which of these applies to its key exchange and to its certificate key and signature.</p>
     </div>
   </div>
 </section>
@@ -109,7 +110,7 @@ url: services/certificate-readiness-assessment/
         <ul>
           <li>A PDF report with ranked findings and the order to renew.</li>
           <li>A CSV of every certificate we found.</li>
-          <li>A spreadsheet in XLSX and CSV with one row per host and port: TLS versions, accepted cipher suites, agreed suite and group, hybrid key exchange supported, certificate signature and key, the two PQC fields and the dates that apply.</li>
+          <li>A spreadsheet in XLSX and CSV with one row per host and port: TLS versions, accepted cipher suites, agreed suite and group, hybrid accepted, certificate signature and key, the two PQC fields and the dates that apply.</li>
           <li>A CycloneDX CBOM (cryptographic bill of materials).</li>
           <li>A 30-minute readout of the results with your team.</li>
         </ul>
