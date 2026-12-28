@@ -56,7 +56,7 @@ url: services/certificate-readiness-assessment/
       <article class="card">
         <span class="badge">Quantum readiness</span>
         <h3>The first question is the inventory</h3>
-        <p>NIST IR 8547 (final, October 2026) deprecates quantum-vulnerable cryptography after 2030 and disallows it after 2035. That covers RSA, ECDSA and EdDSA signatures, and RSA and elliptic-curve key establishment, at every key size. You cannot plan that move for certificates you have not listed.</p>
+        <p>NIST IR 8547 (final, October 2026) deprecates quantum-vulnerable cryptography after 2030 and disallows it after 2035. That covers RSA, ECDSA and EdDSA signatures, and RSA, elliptic-curve and finite-field Diffie-Hellman key establishment, at every key size. You cannot plan that move for certificates you have not listed.</p>
       </article>
     </div>
   </div>
@@ -94,7 +94,7 @@ url: services/certificate-readiness-assessment/
         <li>The certificate chain: signature algorithm, key type and key size.</li>
         <li>Two PQC fields for each endpoint. Key exchange: classical only, hybrid, or ML-KEM only. Certificate: classical, or post-quantum (key and signature use ML-DSA or SLH-DSA).</li>
       </ul>
-      <p>NIST IR 8547 (final, October 2026) deprecates quantum-vulnerable cryptography after 2030 and disallows it after 2035. That covers RSA, ECDSA and EdDSA signatures, and RSA and elliptic-curve key establishment, at every key size. For each endpoint, the report says which of these applies to its key exchange and to its certificate key and signature.</p>
+      <p>NIST IR 8547 (final, October 2026) deprecates quantum-vulnerable cryptography after 2030 and disallows it after 2035. That covers RSA, ECDSA and EdDSA signatures, and RSA, elliptic-curve and finite-field Diffie-Hellman key establishment, at every key size. For each endpoint, the report says which of these applies to its key exchange and to its certificate key and signature.</p>
     </div>
   </div>
 </section>
