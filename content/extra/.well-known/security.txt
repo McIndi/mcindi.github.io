@@ -1,0 +1,5 @@
+Contact: mailto:security@mcindi.com
+Expires: 2027-12-01T00:00:00Z
+Policy: https://github.com/McIndi/mast/blob/main/SECURITY.md
+Preferred-Languages: en
+Canonical: https://www.mcindi.com/.well-known/security.txt

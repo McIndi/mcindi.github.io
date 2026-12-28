@@ -31,11 +31,12 @@ MENUITEMS = (
 )
 
 # Ensure custom domain and Pages metadata get copied into output
-STATIC_PATHS = ["static", "extra/CNAME", "extra/.nojekyll", "extra/robots.txt"]
+STATIC_PATHS = ["static", "extra/CNAME", "extra/.nojekyll", "extra/robots.txt", "extra/.well-known"]
 EXTRA_PATH_METADATA = {
     "extra/CNAME": {"path": "CNAME"},
     "extra/.nojekyll": {"path": ".nojekyll"},
     "extra/robots.txt": {"path": "robots.txt"},
+    "extra/.well-known/security.txt": {"path": ".well-known/security.txt"},
 }
 
 # Feed generation is usually not desired when developing
