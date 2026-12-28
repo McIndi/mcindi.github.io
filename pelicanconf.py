@@ -25,6 +25,7 @@ DISPLAY_CATEGORIES_ON_MENU = False
 # Custom menu items (the main site sections)
 MENUITEMS = (
     ('Engagements', '/#offers'),
+    ('Certificate Assessment', '/services/certificate-readiness-assessment/'),
     ('Proof', '/#case-studies'),
     ('Team', '/#about'),
     ('The McIndi Newsletter', '/newsletter/'),

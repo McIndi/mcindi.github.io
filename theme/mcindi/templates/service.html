@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }} — {{ SITENAME }}{% endblock %}
+{% block description %}{{ (page.summary or page.content)|striptags|truncate(180)|trim }}{% endblock %}
+{% block canonical %}{{ SITEURL }}/{{ page.url }}{% endblock %}
+{% block main_class %}stack{% endblock %}
+{% block content %}{{ page.content }}{% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": {{ page.title|tojson }},
+    "url": "{{ SITEURL }}/{{ page.url }}",
+    "description": {{ (page.summary or page.content)|striptags|truncate(180)|trim|tojson }},
+    "provider": {
+      "@type": "Organization",
+      "name": "{{ SITENAME }}",
+      "url": "{{ SITEURL }}/"
+    }
+  }
+  </script>
+{% endblock %}
