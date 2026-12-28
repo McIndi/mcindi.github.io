@@ -2,7 +2,7 @@ Title: Certificate and TLS Readiness Assessment
 Slug: certificate-readiness-assessment
 Template: service
 Status: hidden
-Summary: A 5-day assessment for a fixed price of $7,500. We list every certificate on the addresses you give us, rank what expires first, and deliver a PDF report, a CSV, a CBOM and a 30-minute readout.
+Summary: A 5-day assessment, $7,500 fixed price. We list your certificates and TLS settings and deliver a PDF report, a spreadsheet, a CSV, a CBOM and a 30-minute readout.
 save_as: services/certificate-readiness-assessment/index.html
 url: services/certificate-readiness-assessment/
 
@@ -56,7 +56,7 @@ url: services/certificate-readiness-assessment/
       <article class="card">
         <span class="badge">Quantum readiness</span>
         <h3>The first question is the inventory</h3>
-        <p>The NIST IR 8547 initial public draft (November 2024) says keys with 112-bit security, such as RSA-2048, are deprecated after 2030, and all RSA and elliptic-curve signatures and key exchange are disallowed after 2035. You cannot plan a move for certificates you have not listed.</p>
+        <p>NIST IR 8547 (final, October 2026) deprecates quantum-vulnerable cryptography after 2030 and disallows it after 2035. That covers RSA, ECDSA and EdDSA signatures, and RSA, elliptic-curve and finite-field Diffie-Hellman key establishment, at every key size. You cannot plan that move for certificates you have not listed.</p>
       </article>
     </div>
   </div>
@@ -85,6 +85,17 @@ url: services/certificate-readiness-assessment/
         <p>We rank the findings and set the renewal order, so your team knows where to start.</p>
       </article>
     </div>
+    <div class="card card-spaced">
+      <h3>For each host and port we record</h3>
+      <ul>
+        <li>Which TLS versions it accepts, from 1.0 to 1.3.</li>
+        <li>Every cipher suite it accepts, and the one it agrees on.</li>
+        <li>The key exchange group it agrees on, and whether it accepts a hybrid post-quantum key exchange group, such as X25519MLKEM768, when the client offers one.</li>
+        <li>The certificate chain: signature algorithm, key type and key size.</li>
+        <li>Two PQC fields for each endpoint. Key exchange: classical only, hybrid, or ML-KEM only. Certificate: classical, or post-quantum (key and signature use ML-DSA or SLH-DSA).</li>
+      </ul>
+      <p>NIST IR 8547 (final, October 2026) deprecates quantum-vulnerable cryptography after 2030 and disallows it after 2035. That covers RSA, ECDSA and EdDSA signatures, and RSA, elliptic-curve and finite-field Diffie-Hellman key establishment, at every key size. For each endpoint, the report says which of these applies to its key exchange and to its certificate key and signature.</p>
+    </div>
   </div>
 </section>
 
@@ -99,6 +110,7 @@ url: services/certificate-readiness-assessment/
         <ul>
           <li>A PDF report with ranked findings and the order to renew.</li>
           <li>A CSV of every certificate we found.</li>
+          <li>A spreadsheet in XLSX and CSV with one row per host and port: TLS versions, accepted cipher suites, agreed suite and group, hybrid accepted, certificate signature and key, the two PQC fields and the dates that apply.</li>
           <li>A CycloneDX CBOM (cryptographic bill of materials).</li>
           <li>A 30-minute readout of the results with your team.</li>
         </ul>
